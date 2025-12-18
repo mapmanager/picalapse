@@ -1,0 +1,22 @@
+# picalapse.example.toml
+#
+# Runtime configuration for picalapse.
+# Copy this file to ./picalapse.toml and edit as needed.
+#
+# During development, picalapse expects the config file
+# to live at the repository root.
+
+[server]
+host = "0.0.0.0"
+port = 8888
+
+[logging]
+level = "INFO"
+
+[paths]
+# Where timelapse images are written
+output_dir = "/mnt/usb/picalapse/images"
+
+[capture]
+# Timelapse interval (seconds)
+interval_sec = 10

@@ -1,0 +1,12 @@
+# Local runtime config
+picalapse.toml
+
+# samba dot files
+._*
+
+# macOS
+.DS_Store
+
+
+
+
